@@ -2,100 +2,306 @@
 
 # 🕶️ Evading
 
-💻 **Cybersecurity Researcher** · 🔴🟣 **Red & Purple Team Operator** · 🚀 **SaaS-Builder**
+### Cybersecurity Researcher · Offensive Security Engineer · Adversarial Security Specialist
 
-⚔️ *Offensive Security* · 🧬 *Malware & Exploit Dev* · 🔍 *Forensics*
+**Low-Level Systems · Vulnerability Research · Exploit Development · Malware Research · Reverse Engineering · Adversary Emulation**
+
+<br>
+
+> **I don't just use security tools. I understand the systems behind them.**
 
 </div>
 
 ---
 
-## 👋 About
+## About
 
-🔒 Fokus auf **Offensive Security**, **Digital Forensics** und **Threat Simulation**.
+I work on the offensive side of modern cybersecurity, operating at the intersection of **low-level systems, vulnerability research, exploit development, malware research, and adversarial operations**.
 
-🌙 Gründer von **4am Knowledge** – praxisnahe Plattform für **Malware-Analyse**, **Exploit-Entwicklung** & **Cybersecurity-Strategien**.
+My focus is on developing a deep technical understanding of complex systems and the weaknesses that affect them.
 
-📚 Autor von **CTF-Writeups**, **Security-Tools** & **Trainingsmaterial** für fortgeschrittene Practitioner.
+From analyzing **binaries, memory structures, and system architectures** to investigating **attack chains, malware behavior, and post-exploitation activity**, I work as close as possible to the underlying mechanisms.
 
----
+I am not interested only in **which tool executes an attack**.
 
-## ⚙️ Core Expertise
+I want to understand:
 
-### 🔴🟣 Red / Purple Team
+* why a system is vulnerable,
+* which technical primitives are being abused,
+* how code is executed and controlled,
+* what traces an attack leaves behind,
+* how attacks can be detected — or evade detection,
+* and how these insights can be turned into new tools and research approaches.
 
-* 🎯 Threat Simulation & Adversary Emulation
-* 🚨 Incident Response & Detection Engineering
+My approach is research- and engineering-driven:
 
-### 💥 Offensive Security
-
-* 🧨 Exploit Development & Vulnerability Research
-* 🧬 Malware Analysis & Reverse Engineering
-
-### 🔍 Forensics & Threat Hunting
-
-* 💾 Memory & Disk Forensics
-* 🕵️ Post-Exploitation Analysis
+> **Understand the system. Find the weakness. Control the execution. Analyze the result.**
 
 ---
 
-## 🧰 Tech Stack
+## Areas of Expertise
 
-### 🧠 Systems & Low-Level
+### ⚔️ Offensive Security & Adversarial Operations
 
-`C` · `C++` · `Assembly`
+* Advanced Threat Simulation
+* Adversary Emulation
+* Red Team Operations
+* Attack Path Analysis
+* Post-Exploitation Research
+* Operational Tradecraft
+* Evasion & Detection Research
+* Security Control Validation
 
-### 🌐 Web / SaaS
-
-`Next.js` · `JavaScript` · `HTML5`
-
-### 🛠️ Tooling
-
-`Linux` · `Git` · `Docker`
-`IDA Pro` · `Ghidra` · `x64dbg` · `Wireshark`
+I study offensive techniques as part of complete attack chains rather than in isolation — from **Initial Access and Execution** through **Privilege Escalation, Persistence, Lateral Movement, and Post-Exploitation**.
 
 ---
 
-## 📂 Projects
+### 💥 Vulnerability Research & Exploit Development
+
+* Vulnerability Research
+* Memory Corruption
+* Exploit Primitives
+* Low-Level System Analysis
+* Windows Internals
+* System Architecture
+* Custom Security Tooling
+* Security Mechanism Analysis
+
+My focus is on understanding the technical root cause of vulnerabilities and the mechanisms that make exploitation possible.
+
+Not just:
+
+> **“Which payload works?”**
+
+But rather:
+
+> **“What primitive is created, why does it exist, and how can it be controlled?”**
+
+---
+
+### 🧬 Malware Research & Reverse Engineering
+
+* Advanced Static Analysis
+* Dynamic Analysis
+* Reverse Engineering
+* Binary Analysis
+* Debugging
+* Execution Tracing
+* Behavioral Analysis
+* Capability Analysis
+* Code & System Interaction
+
+I analyze software across multiple abstraction layers — from observable behavior to internal execution, memory interaction, and system communication.
+
+---
+
+### 🔍 Digital Forensics & Attack Reconstruction
+
+* Memory Forensics
+* Disk & Filesystem Forensics
+* Artifact Analysis
+* Timeline Reconstruction
+* Threat Hunting
+* Post-Incident Investigation
+* Attack Reconstruction
+
+Every attack leaves traces.
+
+The challenge is to correlate those traces, reconstruct the original sequence of events, and distinguish between cause, effect, and resulting artifacts.
+
+---
+
+## 🧰 Technical Stack
+
+### 🧠 Programming Languages & Low-Level
+
+`C` · `C++` · `Rust` · `Go` · `Python` · `Assembly`
+
+### 🪟 Windows & Systems Programming
+
+`Win32 API` · `Windows Internals` · `NTAPI` · `Native API` · `PowerShell`
+
+### 🐧 Linux & Unix Systems
+
+`Linux` · `Bash` · `POSIX` · `System Calls` · `ELF`
+
+### 🌐 Web & Application Security
+
+`JavaScript` · `TypeScript` · `HTML5` · `CSS` · `Next.js`
+
+### 🗄️ Databases & Backend
+
+`SQL` · `PostgreSQL` · `MySQL` · `Redis`
+
+### ⚙️ Infrastructure & Automation
+
+`Git` · `Docker` · `Kubernetes` · `CI/CD` · `REST APIs`
+
+### 🔬 Reverse Engineering & Binary Analysis
+
+`IDA Pro` · `Ghidra` · `x64dbg` · `WinDbg` · `GDB` · `Radare2`
+
+### 🧪 Malware & Dynamic Analysis
+
+`Frida` · `QEMU` · `Cuckoo Sandbox` · `YARA` · `Sysmon`
+
+### 🕵️ Network Analysis & Security
+
+`Wireshark` · `Nmap` · `Zeek` · `Suricata` · `Scapy`
+
+### 🔍 Digital Forensics & Threat Hunting
+
+`Volatility` · `Autopsy` · `The Sleuth Kit` · `KAPE` · `Sigma`
+
+### 🏗️ Architecture & Environments
+
+`x86` · `x64` · `ARM` · `Virtualization` · `Containers` · `Cloud Infrastructure`
+
+---
+
+## Engineering Mindset
+
+I do not just build security tools.
+
+I build tools to **investigate and solve technical problems**.
+
+My work includes:
+
+* Custom Security Tooling
+* Research Automation
+* Low-Level Development
+* Binary Analysis Tools
+* Security Automation
+* Threat Simulation Frameworks
+* Forensic Analysis Tooling
+* SaaS & Platform Architecture
+
+My engineering principles are centered around:
+
+**Control · Reproducibility · Automation · Technical Depth**
+
+---
+
+## Selected Projects
 
 ### 🌙 4am Knowledge
 
-**Advanced Cybersecurity Platform**
+### Independent Cybersecurity Research Platform
 
-* 🧬 Malware, Exploits & Digital Forensics
-* 🧪 Hands-On Labs & CTF-Writeups
-* ⚔️ Realistische Red- & Blue-Team-Szenarien
+4am Knowledge is a platform focused on **technical cybersecurity research, offensive security, and hands-on education**.
+
+The core philosophy is built around:
+
+> **Research → Engineering → Experimentation → Documentation**
+
+Key areas include:
+
+* Malware Research
+* Reverse Engineering
+* Vulnerability Research
+* Exploit Development
+* Digital Forensics
+* Adversary Emulation
+* Red & Purple Teaming
+* CTFs and Technical Writeups
+
+The goal is to go beyond explaining security concepts theoretically and instead investigate them technically and make them practically understandable.
+
+---
 
 ### 🤖 Evading AI
 
-**AI-gestützte Security-Tools**
+### AI-Assisted Cybersecurity Research
 
-* ⚙️ Automatisierte Threat Simulation
-* 🟣 Purple-Team Workflows
-* 🔍 Forensik-nahe Analyse
+A research project at the intersection of **Artificial Intelligence, Security Research, and Security Engineering**.
 
-### ⚙️ Systems & Research
+Focus areas include:
 
-* 🧠 Low-Level Research & Custom Tooling
-* 🔍 Reverse Engineering
-* 🎯 Fokus: Systemarchitektur & Exploit-Techniken
+* Security Research Automation
+* Threat Simulation
+* Offensive Security Workflows
+* Research Assistance
+* Forensic Analysis
+* Security Tooling
 
----
+The goal is not to replace human expertise.
 
-## 🧭 Philosophy
-
-> ⚔️ Angriff verstehen. 🛡️ Verteidigung meistern. 🔎 Lösungen transparent entwickeln.
-
-* 🌍 Open Source & Collaboration
-* ⚖️ Responsible Offensive & Defensive Security
-* 📐 Klarer, dokumentierter Code
-* 🧪 Praxisnahes Lernen & CTF-getriebener Ansatz
+It is to extend the speed, depth, and reach of technical security research.
 
 ---
 
-## 📈 Highlights
+### ⚙️ Systems & Security Research
 
-* 🔥 1–2 Jahre Red & Purple Team Operations
-* 🏆 15+ CTFs · mehrfach Podium
-* 🛠️ Open-Source Contributor
-* 🐞 Bug Bounties & Security Research
+Ongoing research and development across areas including:
+
+* Low-Level Systems
+* Reverse Engineering
+* Vulnerability Research
+* Exploit Development
+* System Architecture
+* Malware Analysis
+* Custom Security Tooling
+* Security Automation
+
+---
+
+## Research Philosophy
+
+> **The deeper you understand the system, the fewer abstractions you need.**
+
+I do not believe cybersecurity is simply a collection of tools.
+
+Tools are replaceable.
+
+Understanding the underlying mechanisms is not.
+
+That is why my work is guided by:
+
+* **Technical Depth over Tool Dependency**
+* **Understanding over Assumption**
+* **Research over Repetition**
+* **Engineering over Shortcuts**
+* **Reproducibility over Black Boxes**
+* **Documentation over Security Theater**
+
+The best security researchers do not merely know the tools.
+
+They understand the systems those tools operate on.
+
+---
+
+## Achievements & Focus
+
+* 🏆 15+ CTF competitions with multiple podium finishes
+* 🛠️ Development of custom security and research tooling
+* 🐞 Vulnerability Research & Bug Bounty
+* 🔬 Ongoing research into malware, exploitation, and low-level systems
+* 🚀 Building independent cybersecurity and SaaS projects
+* 🧠 Focus on technical depth over superficial tool usage
+
+---
+
+## Current Research Focus
+
+**Offensive Security**
+**Adversary Emulation**
+**Vulnerability Research**
+**Exploit Development**
+**Malware Research**
+**Reverse Engineering**
+**Low-Level Systems**
+**Evasion Research**
+**Digital Forensics**
+**Security Engineering**
+
+---
+
+<div align="center">
+
+## 🕶️ Understand Everything. Assume Nothing.
+
+### Research · Build · Break · Analyze · Improve
+
+</div>
+
+</div>

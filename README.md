@@ -2,7 +2,7 @@
 
 # 🕶️ Evading
 
-### Cybersecurity Researcher · Offensive Security Engineer · Adversarial Security Specialist
+### Cybersecurity Researcher · Hacker · Offensive Security Engineer · Adversarial Security Specialist
 
 **Low-Level Systems · Vulnerability Research · Exploit Development · Malware Research · Reverse Engineering · Adversary Emulation**
 
@@ -36,6 +36,35 @@ I want to understand:
 My approach is research- and engineering-driven:
 
 > **Understand the system. Find the weakness. Control the execution. Analyze the result.**
+
+---
+
+## 🏆 Hands-On Security Performance
+
+Practical experience validated through hands-on labs, CTF-style challenges, and security scenarios on **TryHackMe**.
+
+### ⚡ Selected Challenge Completions
+
+| Room / Challenge                                  | Completion Time |
+| ------------------------------------------------- | --------------: |
+| **Mr. Robot CTF**                                 |        `10 min` |
+| **Anonymous Playground**                          |        `28 min` |
+| **Anonymous**                                     |        `32 min` |
+| **Internal**                                      |        `33 min` |
+| **Iron Corp**                                     |        `40 min` |
+| **Uranium CTF**                                   |        `40 min` |
+| **CCT2019 — US Navy Cyber Competition Team 2019** |        `55 min` |
+
+### 🎖️ Earned Badges
+
+* 🤖 **Mr. Robot**
+* 🕶️ **Anonymous**
+* 🇺🇸 **CCT2019 — US Navy Cyber Competition Team 2019**
+* 🐐 **OSINT Goat**
+
+These challenges represent hands-on exposure to areas including **enumeration, exploitation, privilege escalation, web security, OSINT, post-exploitation, and attack-path analysis**.
+
+> ** Just a glimpse of the work Speed matters. Understanding matters more.**
 
 ---
 
@@ -273,6 +302,7 @@ They understand the systems those tools operate on.
 ## Achievements & Focus
 
 * 🏆 15+ CTF competitions with multiple podium finishes
+* 🏅 Hands-on TryHackMe challenge experience with multiple earned badges
 * 🛠️ Development of custom security and research tooling
 * 🐞 Vulnerability Research & Bug Bounty
 * 🔬 Ongoing research into malware, exploitation, and low-level systems

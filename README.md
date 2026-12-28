@@ -33,16 +33,15 @@ Meine Ergebnisse dokumentiere ich in Writeups und eigenen Tools.
 
 ### Vertieft
 
-- **Game-Client-Analyse:** Reverse Engineering von Spielstrukturen (Pointer-Chains, Entity-Listen, Bone-Matrizen), Offset-Dumping und Signatur-Scans, die Updates überstehen.
-- **Usermode-Techniken:** Inline-, IAT/EAT- und VMT-Hooking; Manual Mapping, Reflective DLL Injection, Thread Hijacking und APC Injection.
-- **Kernel-Treiber:** WDM/KMDF-Grundlagen, IRQL-Management, MDL-Speicheroperationen und Speicherzugriff (`MmCopyVirtualMemory`, `CR3`-Translation).
-- **Anti-Cheat-Mechanismen:** Wie Erkennung funktioniert (`ObRegisterCallbacks`, Handle-Stripping, Stack-Walking) und welche Treiber-Spuren entstehen (`PiDDBCacheTable`, `MmUnloadedDrivers`, Pool-Tags).
+- **Game-Client-Analyse:** Rekonstruktion komplexer Spielstrukturen und Objektgraphen (Pointer-Chains, Entity-Arrays, Bone-Matrizen) sowie automatisiertes Offset-Dumping und update-resiliente Signatur-Pipelines.
+- **Usermode-Instrumentation & Stealth-Mapping:** Header-freies Manual PE-Mapping (inkl. manueller TLS-, Import- und `.pdata`/Exception-Registrierung), Module-Stomping signierter Module, Shadow-VMT- & Page-Guard-/VEH-Hooking sowie Wahrung konsistenter Callstacks bei indirekten Ausführungspfaden.
+- **Kernel-Architektur & Physischer Speicherzugriff:** Systemnahe Kernel-Entwicklung abseits klassischer `IOCTL`-Device-Objekte – attach-freie `CR3`-/Page-Table-Walks (`PML4` → `PT`), dynamisches PTE-Remapping und direkter physischer Speicherzugriff, MDL-Operationen sowie IRQL-sichere, lockfreie Inter-Process-Kommunikation.
+- **Moderne Anti-Cheat-Telemetrie & Kernel-Forensik:** Tiefenanalyse aktueller Erkennungsarchitekturen – `NMI`- sowie `APC`/`DPC`-basiertes Stack-Unwinding über System-Threads, `EtwTi`-Telemetrie, PFN- und `BigPool`-Inspektion, `ObRegisterCallbacks` sowie persistente Lade-Spuren (`PiDDBCacheTable`, `MmUnloadedDrivers`, `KernelHashBucketList`, `WdFilter`) unter `HVCI`/`VBS`- und `PatchGuard`-Grenzen.
 
 ### Aktuell in Arbeit
 
-- **Hypervisor:** Intel VT-x / AMD-V Grundlagen und EPT-Hooking.
-- **UEFI & Boot-Kette:** UEFI-Treiber mit `EDK II`, Analyse von `bootmgfw.efi` → `winload.efi`, DMA-Konzepte sowie Grenzen von Secure Boot und TPM.
-- **Kernel-Erkennung im Detail:** DPC-/NMI-Checks, BigPool-Analyse und die Grenzen von PatchGuard.
+- **Hypervisor & SLAT:** Intel VT-x / AMD-V Architektur, EPT-Split-Views (Trennung von Execute- und Read/Write-Sichten) sowie Analyse von VM-Exit- und Timing-Verhalten.
+- **UEFI & Pre-Boot:** Entwicklung von `EDK II`-Treibern, EFI Runtime Services sowie Analyse der Boot-Transition (`bootmgfw.efi` → `winload.efi` bis `ExitBootServices`).
 
 ---
 

@@ -2,15 +2,15 @@
 
 # Evading
 
-**Security Research · Windows Internals · Reverse Engineering · Game Security**
+**Game Hacking · Anti-Cheat Research · Windows Internals · Reverse Engineering**
 
-<sub>Vulnerability Research · Malware-Analyse · Digitale Forensik · Kernel-Entwicklung</sub>
+<sub>UEFI · Hypervisor · Kernel · Usermode · Game-Client-Analyse</sub>
 
 <br>
 
-![Focus](https://img.shields.io/badge/Focus-Windows%20Internals-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Research](https://img.shields.io/badge/Research-Reverse%20Engineering-8B0000?style=for-the-badge)
-![Forensics](https://img.shields.io/badge/Defense-Forensics%20%26%20Detection-2E7D32?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Game%20Hacking-8B0000?style=for-the-badge)
+![Research](https://img.shields.io/badge/Research-Anti--Cheat-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Kernel](https://img.shields.io/badge/Level-Firmware%20→%20Usermode-2E2E2E?style=for-the-badge)
 
 <br>
 
@@ -22,52 +22,66 @@
 
 ### Über mich
 
-Ich untersuche Software, Spiele und Betriebssysteme dort, wo Abstraktionen enden: an der Grenze zwischen **Firmware, Kernel und Usermode**. Mich interessiert, wie Schutzmechanismen aufgebaut sind, wo ihre architektonischen Grenzen liegen und wie sich das Zusammenspiel von Angriff und Erkennung nachvollziehbar analysieren und dokumentieren lässt.
+Ich untersuche Spiele und Betriebssysteme dort, wo Abstraktionen enden: an der Grenze zwischen **Firmware, Hypervisor, Kernel und Usermode**. Mich interessiert, wie Anti-Cheat-Systeme aufgebaut sind, was sie prüfen und wo ihre architektonischen Grenzen liegen.
 
-Mein Fokus liegt auf systemnaher Windows-Entwicklung, Binäranalyse, Anti-Cheat- und Pre-Boot-Forschung sowie forensischer Artefaktauswertung.
+Mein Fokus liegt auf Game Hacking, Anti-Cheat-Forschung und systemnaher Windows-Entwicklung.
 
 > [!IMPORTANT]
-> Offensive Techniken untersuche ich **ausschließlich in eigenen Projekten und autorisierten Testumgebungen**, immer mit Blick darauf, welche Spuren sie hinterlassen und wie man sie erkennt.
+> Game Hacking & Anti-Cheat-Bypass-Forschung, **ausschließlich in eigenen Projekten und autorisierten Testumgebungen**.
 
 ---
 
 ## Schwerpunkte
 
+Ich analysiere Anti-Cheat-Systeme von der Firmware bis in den Usermode, also wie sie erkennen, was sie prüfen und an welchen Stellen sie sich umgehen lassen. Das setze ich in eigenen Testumgebungen praktisch um.
+
 <details open>
-<summary><b>01 · Windows-Internals, Kernel & Speicherverwaltung</b></summary>
+<summary><b>01 · Firmware & Pre-Boot (UEFI)</b></summary>
 <br>
 
-- **Treiberarchitektur:** Entwicklung und Analyse von WDM-/KMDF-Treibern unter Einhaltung der IRQL- und Synchronisationsregeln.
-- **Speicherverwaltung & Adressierung:** MDL-basierte Speicheroperationen, Übersetzung virtueller in physische Adressen über `CR3` und Page Tables, Unterschiede zwischen prozessübergreifendem (`MmCopyVirtualMemory`) und physischem Speicherzugriff.
+- **UEFI-Entwicklung:** Eigene UEFI-Treiber mit `EDK II`, EFI Runtime Services.
+- **Boot-Kette:** Analyse von `bootmgfw.efi` → `winload.efi` und der Übergabe an den Kernel.
+- **Plattform-Grenzen:** DMA-Konzepte, Secure Boot und TPM aus Sicht von Anti-Cheat-Systemen.
 
 </details>
 
 <details open>
-<summary><b>02 · Anti-Cheat-Forschung & Pre-Boot-Systeme</b></summary>
+<summary><b>02 · Hypervisor</b></summary>
 <br>
 
-- **UEFI, Firmware & Boot-Kette:** UEFI-Treiberentwicklung mit `EDK II`, Analyse der Boot-Kette (`bootmgfw.efi` → `winload.efi`) und der EFI Runtime Services; Bewertung von DMA-Angriffsflächen sowie der Grenzen von Secure Boot und TPM.
-- **Hooking über mehrere Ebenen:** Inline-, IAT/EAT- und VMT-Hooking im Usermode, Syscall-Interception im Kernel (SSDT, ETW-basierte Konzepte) und EPT-Hooking auf Hypervisor-Ebene.
-- **Code-Ausführung & Mapping:** Manual Mapping von PE-Images, Reflective DLL Injection, Thread- und APC-basierte Ausführung sowie Missbrauch signierter Komponenten und Kernel-Callbacks. Jede Technik wird zusammen mit ihren Erkennungsmerkmalen analysiert.
-- **Erkennungsmechanismen & Kernel-Artefakte:** Wie Anti-Cheats prüfen (`ObRegisterCallbacks`, Handle-Stripping, Stack-Walking, DPC-/NMI-Checks) und welche Spuren zurückbleiben (`PiDDBCacheTable`, `MmUnloadedDrivers`, Pool-Tags, BigPool); dazu die Grenzen von PatchGuard.
+- **Virtualisierung:** Intel VT-x / AMD-V Grundlagen und EPT-Hooking.
+- **Sichtbarkeit:** Wie Anti-Cheats Hypervisoren und virtualisierte Umgebungen erkennen.
 
 </details>
 
 <details open>
-<summary><b>03 · Reverse Engineering & Binäranalyse</b></summary>
+<summary><b>03 · Kernel</b></summary>
 <br>
 
-- **Vulnerability Research:** Statische und dynamische Analyse nativer Binaries, Deobfuskation, Prüfung von Speichersicherheit und Kontrollfluss-Schutz.
-- **Client- & Speicheranalyse:** Rekonstruktion von Datenstrukturen und Objektbeziehungen (Pointer-Chains, Entity-Listen, Bone-Matrizen), automatisiert über Signatur-Scans und Offset-Dumping, die auch Client-Updates überstehen.
+- **Treiberentwicklung:** WDM/KMDF, IRQL-Management, MDL-Speicheroperationen.
+- **Speicherzugriff:** `MmCopyVirtualMemory`, physischer Speicherzugriff, `CR3`-Translation.
+- **Syscall-Ebene:** SSDT- und ETW-basierte Hook-Konzepte (`InfinityHook`), Grenzen von PatchGuard.
+- **Anti-Cheat-Mechanismen:** `ObRegisterCallbacks`, Handle-Stripping, Stack-Walking, DPC-/NMI-Checks.
+- **Treiber-Spuren:** `PiDDBCacheTable`, `MmUnloadedDrivers`, Pool-Tags, BigPool-Einträge.
 
 </details>
 
 <details open>
-<summary><b>04 · Malware-Analyse, Forensik & Tooling</b></summary>
+<summary><b>04 · Usermode & Injection</b></summary>
 <br>
 
-- **Forensische Korrelation:** Speicherabbilder sowie Host- und Netzwerk-Telemetrie zusammenführen; präzise YARA-Regeln für ungewöhnliche Boot-, Treiber- und Prozesszustände.
-- **Eigene Tools:** Analyse-, Dumping- und Instrumentierungswerkzeuge, mit denen sich Untersuchungen reproduzierbar wiederholen lassen.
+- **Hooking:** Inline-, IAT/EAT- und VMT-Hooking.
+- **Injection:** Manual Mapping, Reflective DLL Injection, Thread Hijacking, APC Injection.
+- **Ausführung über Fremdkomponenten:** Signierte Systemkomponenten und Callbacks.
+
+</details>
+
+<details open>
+<summary><b>05 · Game-Client-Analyse</b></summary>
+<br>
+
+- **Reverse Engineering:** Rekonstruktion von Datenstrukturen, Pointer-Chains, Entity-Listen und Bone-Matrizen.
+- **Automatisierung:** Offset-Dumping, Signatur-Scans und Pattern-Automatisierung, die auch Client-Updates überstehen.
 
 </details>
 
@@ -88,7 +102,6 @@ Mein Fokus liegt auf systemnaher Windows-Entwicklung, Binäranalyse, Anti-Cheat-
 | **Sprachen** | `C` · `C++` · `Rust` · `Go` · `Python` · `x86/x64 Assembly` |
 | **Low-Level & Plattformen** | `Windows Kernel (WDM/KMDF)` · `EDK II (UEFI)` · `Linux` · `QEMU/KVM` |
 | **Reverse Engineering & Debugging** | `IDA Pro` · `Ghidra` · `WinDbg` · `x64dbg` · `GDB` · `ReClass.NET` · `Cheat Engine` |
-| **Forensik & Detection** | `Volatility` · `YARA` · `Sysmon` · `Wireshark` · `Autopsy` |
 | **Engineering & Infrastruktur** | `Git` · `Docker` · `PostgreSQL` · `TypeScript` · `PowerShell` · `Bash` |
 
 ---
@@ -97,8 +110,8 @@ Mein Fokus liegt auf systemnaher Windows-Entwicklung, Binäranalyse, Anti-Cheat-
 
 | Projekt | Beschreibung | Status |
 | :--- | :--- | :---: |
-| **[4am Knowledge](#)** | Technische Wissensbasis mit ausführlichen Writeups zu Reverse Engineering, Malware-Analyse, Forensik und praktischer Sicherheitsforschung, mit nachvollziehbaren Analysewegen statt reiner Ergebnisse. | ![](https://img.shields.io/badge/-Im%20Aufbau-orange?style=flat-square) |
-| **[Evading AI](#)** | Experimente mit LLM-gestützten Sicherheitsabläufen: automatisierte Recherche, Triage von Artefakten und Unterstützung bei der Analyse. | ![](https://img.shields.io/badge/-Aktiv-brightgreen?style=flat-square) |
+| **[4am Knowledge](#)** | Technische Wissensbasis mit ausführlichen Writeups zu Reverse Engineering, Windows-Internals und Anti-Cheat-Forschung, mit nachvollziehbaren Analysewegen statt reiner Ergebnisse. | ![](https://img.shields.io/badge/-Im%20Aufbau-orange?style=flat-square) |
+| **[Evading AI](#)** | Experimente mit LLM-gestützten Abläufen: automatisierte Recherche, Triage und Unterstützung bei der Analyse. | ![](https://img.shields.io/badge/-Aktiv-brightgreen?style=flat-square) |
 
 ---
 

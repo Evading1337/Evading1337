@@ -1,78 +1,50 @@
-<div align="center">
-
 # Evading
 
-### Cybersecurity Research · Systems · Reverse Engineering
+**Cybersecurity Research · Systems · Reverse Engineering**  
+Schwachstellenanalyse · Malware-Analyse · Digitale Forensik · Windows-Kernel-Entwicklung
 
-**Schwachstellenanalyse · Malware-Analyse · Digitale Forensik · Kernel-Entwicklung**
+> *Analysieren · Verstehen · Entwickeln · Dokumentieren*
 
-</div>
-
----
-
-## Profil
-
-Ich beschäftige mich mit Cybersicherheit, Systemanalyse und systemnaher Softwareentwicklung. Meine Interessenschwerpunkte sind Reverse Engineering, Schwachstellenanalyse, Malware-Analyse, digitale Forensik und die Entwicklung von Kernel-Treibern.
-
-Ich habe ein Jahr in einem privaten IT-Unternehmen gearbeitet und dort praktische Berufserfahrung gesammelt. In Labs und autorisierten Forschungsumgebungen untersuche ich, wie Software und Betriebssysteme funktionieren, wie Sicherheitsprobleme entstehen und wie sich Ergebnisse nachvollziehbar dokumentieren lassen.
-
-Ein weiterer Schwerpunkt ist die Low-Level-Entwicklung für Windows, einschließlich Kernel-Treibern und der Analyse von Anti-Cheat-Systemen. Experimente mit Cheats führe ich ausschließlich in eigenen Projekten oder autorisierten Testumgebungen durch.
+Ich untersuche, wie Software und Betriebssysteme im Detail funktionieren, wo Sicherheitsprobleme entstehen und wie sich Befunde reproduzierbar dokumentieren lassen. Mein Fokus liegt auf systemnaher Entwicklung, Binäranalyse und forensischer Artefaktauswertung – mit einem Jahr Praxiserfahrung in einem privaten IT-Unternehmen sowie laufender Arbeit in eigenen Labs und autorisierten Forschungsumgebungen.
 
 ---
 
 ## Schwerpunkte
 
-- Reverse Engineering und Binäranalyse
-- Windows- und Linux-Systeme
-- Kernel-Treiber und systemnahe Entwicklung
-- Schwachstellenanalyse und Speichersicherheit
-- Statische und dynamische Malware-Analyse
-- Digitale Forensik und Artefaktanalyse
-- Analyse von Anti-Cheat-Systemen in Testumgebungen
-- Automatisierung und Entwicklung eigener Analysewerkzeuge
+- **Reverse Engineering & Binäranalyse:** Statische und dynamische Analyse, Speichersicherheit, Schwachstellensuche
+- **Windows-Internals & Kernel:** Treiberentwicklung, Systemverhalten, Analyse von Anti-Cheat-Mechanismen *(ausschließlich in eigenen Projekten und autorisierten Testumgebungen)*
+- **Malware-Analyse & Forensik:** Artefaktanalyse, Netzwerk- und Host-Telemetrie, YARA-Regeln
+- **Tooling & Automatisierung:** Eigene Analyse- und Hilfswerkzeuge für reproduzierbare Workflows
 
 ---
 
-## Technologien und Werkzeuge
+## Tech Stack & Werkzeuge
 
-**Programmiersprachen:** `C` · `C++` · `Rust` · `Go` · `Python` · `Assembly`
-
-**Systeme:** `Windows` · `Linux` · `PowerShell` · `Bash`
-
-**Analyse:** `Ghidra` · `IDA Pro` · `GDB` · `WinDbg` · `x64dbg`
-
-**Forensik und Sicherheit:** `Wireshark` · `YARA` · `Sysmon` · `Volatility` · `Autopsy`
-
-**Entwicklung:** `Git` · `Docker` · `PostgreSQL` · `JavaScript` · `TypeScript`
+| Bereich | Werkzeuge / Sprachen |
+| :--- | :--- |
+| **Sprachen** | `C` · `C++` · `Rust` · `Go` · `Python` · `Assembly` |
+| **Systeme & Shells** | `Windows` · `Linux` · `PowerShell` · `Bash` |
+| **Reverse Engineering** | `Ghidra` · `IDA Pro` · `GDB` · `WinDbg` · `x64dbg` |
+| **Forensik & Monitoring** | `Wireshark` · `YARA` · `Sysmon` · `Volatility` · `Autopsy` |
+| **Entwicklung & Ops** | `Git` · `Docker` · `PostgreSQL` · `JavaScript` · `TypeScript` |
 
 ---
 
-## Projekte
+## Projekte & Forschung
 
-### 4am Knowledge
-
-Eine Plattform für technische Beiträge und Lerninhalte rund um Cybersicherheit. Geplante Themen sind Reverse Engineering, Malware-Analyse, digitale Forensik und praxisorientierte Sicherheitsforschung.
-
-### Evading AI
-
-Ein Projekt zur Erkundung möglicher KI-Unterstützung bei Recherche, Analyse und Sicherheitsautomatisierung.
+- **4am Knowledge** — Wissensplattform und Writeup-Sammlung zu Reverse Engineering, Malware-Analyse, digitaler Forensik und praxisnaher Sicherheitsforschung. *(Status: im Aufbau)*
+- **Evading AI** — Experimentelle Arbeiten zu KI-gestützter Recherche, Triage und Automatisierung in Sicherheitsworkflows. *(Status: aktiv)*
 
 ---
 
-## Praktische Erfahrung
+## Praxis & Labs
 
-Erfahrung aus einem Jahr Mitarbeit in einem privaten IT-Unternehmen sowie aus TryHackMe-Labs und CTF-Übungen. Zu den behandelten Bereichen gehören Websicherheit, Enumeration, Rechteausweitung und OSINT.
-
-**Ausgewählte Challenges:** Mr. Robot CTF · Anonymous · Internal · Iron Corp · Uranium CTF
+- **Berufspraxis:** 1 Jahr Mitarbeit in einem privaten IT-Unternehmen (System- und Sicherheitskontext).
+- **Offensive/Defensive Labs:** TryHackMe & CTFs mit Fokus auf Web-Sicherheit, Enumeration, Privilege Escalation und OSINT.
+- **Ausgewählte Challenges:** *Mr. Robot CTF* · *Anonymous* · *Internal* · *Iron Corp* · *Uranium CTF*
 
 ---
 
 ## Arbeitsweise
 
-Ich lege Wert auf nachvollziehbare Analysen, reproduzierbare Ergebnisse und klare Dokumentation. Mein Ziel ist es, technische Zusammenhänge zu verstehen und daraus praktische Erkenntnisse für die Sicherheit und Funktionsweise von Systemen abzuleiten.
-
-<div align="center">
-
-**Analysieren · Verstehen · Entwickeln · Dokumentieren**
-
-</div>
+Reproduzierbarkeit vor Tempo: saubere Testumgebungen, nachvollziehbare Hypothesen, dokumentierte Artefakte und Code, der den Analyseprozess abkürzt.
